@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "seq": 1,
+  "generated": "2026-12-18T04:39:27Z",
+  "expires": "2027-06-16T04:39:27Z",
+  "modules": [
+    {
+      "id": "argos.hola",
+      "title": "Hola",
+      "description": "Módulo de prueba de la API 2: interfaz Angular, sidecar, evento, comando y ajuste.",
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjMiIHk9IjMiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgcng9IjQiLz48cGF0aCBkPSJNOCAxMmg4TTEyIDh2OCIvPjwvc3ZnPgo=",
+      "repository": "https://github.com/ronal-xavi/argos-modulo-hola",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "api": "^2.0.0",
+          "core": ">=0.2.0 <1.0.0",
+          "arch": "aarch64-apple-darwin",
+          "url": "https://github.com/ronal-xavi/argos-modulo-hola/releases/download/v1.0.0/argos.hola-1.0.0-aarch64-apple-darwin.argos",
+          "sha256": "219fdfc4fb3325a61a415a7ca227a117e929c9d30eb91eed0818eb85a60505c2",
+          "size": 323476,
+          "permissions": [
+            "workspace.read"
+          ]
+        }
+      ]
+    }
+  ]
+}

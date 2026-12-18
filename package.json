@@ -1,0 +1,15 @@
+{
+  "name": "argos-catalogo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generar": "node scripts/generar.mjs",
+    "firmar": "node scripts/firmar.mjs",
+    "verificar": "node scripts/verificar.mjs",
+    "verificar:paquetes": "node scripts/verificar.mjs --paquetes"
+  },
+  "dependencies": {
+    "@argos/sdk": "https://github.com/ronal-xavi/argos-sdk/releases/download/v2.0.0/argos-sdk-2.0.0.tgz",
+    "semver": "7.8.6"
+  }
+}
