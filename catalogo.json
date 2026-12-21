@@ -1,8 +1,8 @@
 {
   "format": 1,
-  "seq": 8,
-  "generated": "2026-12-20T04:07:47Z",
-  "expires": "2027-06-18T04:07:47Z",
+  "seq": 9,
+  "generated": "2026-12-21T16:04:14Z",
+  "expires": "2027-06-19T16:04:14Z",
   "modules": [
     {
       "id": "argos.archivos",
@@ -153,6 +153,27 @@
             "secrets",
             "workspace.read",
             "workspace.write"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "argos.tuneles",
+      "title": "Túneles",
+      "description": "Perfiles SSH para reenviar puertos locales a través de un bastión.",
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNWI5MWU2IiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICA8cGF0aCBkPSJNNCAxOXYtN2E4IDggMCAwIDEgMTYgMHY3TTIgMTloMjBNOCAxOXYtN2E0IDQgMCAwIDEgOCAwdjdNMTAgMTRoNG0tMi0yIDIgMi0yIDIiLz4KPC9zdmc+Cg==",
+      "repository": "https://github.com/ronal-xavi/argos-modulo-tuneles",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "api": "^2.0.0",
+          "core": ">=0.3.1 <1.0.0",
+          "arch": "any",
+          "url": "https://github.com/ronal-xavi/argos-modulo-tuneles/releases/download/v1.0.0/argos.tuneles-1.0.0-any.argos",
+          "sha256": "eaec00d7942b32c7899c7aa3fe425bbf025e9e0fbc91e51d58c54188f795f0f5",
+          "size": 4305,
+          "permissions": [
+            "terminal"
           ]
         }
       ]
