@@ -1,8 +1,8 @@
 {
   "format": 1,
-  "seq": 13,
-  "generated": "2026-12-21T17:48:28Z",
-  "expires": "2027-06-19T17:48:28Z",
+  "seq": 14,
+  "generated": "2026-12-23T20:04:09Z",
+  "expires": "2027-06-21T20:04:09Z",
   "modules": [
     {
       "id": "argos.archivos",
@@ -139,6 +139,23 @@
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSI2IiBjeT0iNiIgcj0iMiIvPjxjaXJjbGUgY3g9IjYiIGN5PSIxOCIgcj0iMiIvPjxjaXJjbGUgY3g9IjE4IiBjeT0iOCIgcj0iMiIvPjxwYXRoIGQ9Ik02IDh2OE0xOCAxMGMwIDQtNiAzLTEwIDYiLz48L3N2Zz4K",
       "repository": "https://github.com/ronal-xavi/argos-modulo-git",
       "versions": [
+        {
+          "version": "2.0.3",
+          "api": "^2.0.0",
+          "core": ">=0.3.0 <1.0.0",
+          "arch": "aarch64-apple-darwin",
+          "url": "https://github.com/ronal-xavi/argos-modulo-git/releases/download/v2.0.3/argos.repos-2.0.3-aarch64-apple-darwin.argos",
+          "sha256": "e4b3e65e0f7631584d814299c20495b19ad5dcff217515c533dbab2b10b30c4d",
+          "size": 5239998,
+          "permissions": [
+            "network",
+            "process.spawn",
+            "secrets",
+            "terminal",
+            "workspace.read",
+            "workspace.write"
+          ]
+        },
         {
           "version": "2.0.0",
           "api": "^2.0.0",
