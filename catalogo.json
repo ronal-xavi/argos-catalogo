@@ -1,8 +1,8 @@
 {
   "format": 1,
-  "seq": 14,
-  "generated": "2026-12-23T20:04:09Z",
-  "expires": "2027-06-21T20:04:09Z",
+  "seq": 15,
+  "generated": "2026-12-24T02:45:15Z",
+  "expires": "2027-06-22T02:45:15Z",
   "modules": [
     {
       "id": "argos.archivos",
@@ -239,6 +239,27 @@
           "size": 4305,
           "permissions": [
             "terminal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "argos.utilidades",
+      "title": "Utilidades",
+      "description": "Herramientas locales de texto, desarrollo y archivos.",
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0xNC43IDYuM2E0IDQgMCAwIDAtNS40IDUuNEwzIDE4bDMgMyA2LjMtNi4zYTQgNCAwIDAgMCA1LjQtNS40TDE1IDEybC0zLTN6Ii8+PC9zdmc+Cg==",
+      "repository": "https://github.com/ronal-xavi/argos-modulo-utilidades",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "api": "^2.0.0",
+          "core": ">=0.3.0 <1.0.0",
+          "arch": "aarch64-apple-darwin",
+          "url": "https://github.com/ronal-xavi/argos-modulo-utilidades/releases/download/v1.0.0/argos.utilidades-1.0.0-aarch64-apple-darwin.argos",
+          "sha256": "858b4975187f7464981f1dfb5d88558da0c7332c52ba7a7abfac57c5e7f3aa09",
+          "size": 1249738,
+          "permissions": [
+            "process.spawn"
           ]
         }
       ]
