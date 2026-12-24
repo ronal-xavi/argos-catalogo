@@ -1,8 +1,8 @@
 {
   "format": 1,
-  "seq": 15,
-  "generated": "2026-12-24T02:45:15Z",
-  "expires": "2027-06-22T02:45:15Z",
+  "seq": 16,
+  "generated": "2026-12-24T03:01:00Z",
+  "expires": "2027-06-22T03:01:00Z",
   "modules": [
     {
       "id": "argos.archivos",
@@ -258,6 +258,27 @@
           "url": "https://github.com/ronal-xavi/argos-modulo-utilidades/releases/download/v1.0.0/argos.utilidades-1.0.0-aarch64-apple-darwin.argos",
           "sha256": "858b4975187f7464981f1dfb5d88558da0c7332c52ba7a7abfac57c5e7f3aa09",
           "size": 1249738,
+          "permissions": [
+            "process.spawn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "argos.wiki",
+      "title": "Wiki",
+      "description": "Navega, busca y edita documentos Markdown de tus carpetas de Obsidian.",
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0xMiA1djE1bTAtMTVDOSAzIDYgMyAzIDR2MTVjMy0xIDYtMSA5IDEgMy0yIDYtMiA5LTFWNGMtMy0xLTYtMS05IDF6TTYgOGgzbS0zIDRoM202LTRoM20tMyA0aDMiLz48L3N2Zz4K",
+      "repository": "https://github.com/ronal-xavi/argos-modulo-wiki",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "api": "^2.0.0",
+          "core": ">=0.3.0 <1.0.0",
+          "arch": "aarch64-apple-darwin",
+          "url": "https://github.com/ronal-xavi/argos-modulo-wiki/releases/download/v1.0.0/argos.wiki-1.0.0-aarch64-apple-darwin.argos",
+          "sha256": "15ea212217305f92463cf35f487e43ed404c7f308b5d25246c6f8cbc73dbb124",
+          "size": 2325556,
           "permissions": [
             "process.spawn"
           ]
