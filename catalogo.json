@@ -1,8 +1,8 @@
 {
   "format": 1,
-  "seq": 16,
-  "generated": "2026-12-24T03:01:00Z",
-  "expires": "2027-06-22T03:01:00Z",
+  "seq": 17,
+  "generated": "2026-12-24T03:34:01Z",
+  "expires": "2027-06-22T03:34:01Z",
   "modules": [
     {
       "id": "argos.archivos",
@@ -107,6 +107,28 @@
             "process.spawn",
             "workspace.read",
             "workspace.write"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "argos.aws",
+      "title": "AWS",
+      "description": "Cuentas SSO, CloudWatch Logs Insights, Live Tail y trazas entre cuentas.",
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxwYXRoIGQ9Ik0xOSAxOEg3YTYgNiAwIDEgMSA1LjgtNy42QTQuNSA0LjUgMCAxIDEgMTkgMThaIi8+PC9zdmc+Cg==",
+      "repository": "https://github.com/ronal-xavi/argos-modulo-aws",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "api": "^2.0.0",
+          "core": ">=0.3.1 <1.0.0",
+          "arch": "aarch64-apple-darwin",
+          "url": "https://github.com/ronal-xavi/argos-modulo-aws/releases/download/v0.1.0/argos.aws-0.1.0-aarch64-apple-darwin.argos",
+          "sha256": "bd901fff655b5bdcc93d7777bc89b74696bb78e300b6c57178589d7c61375f24",
+          "size": 5830467,
+          "permissions": [
+            "network",
+            "process.spawn"
           ]
         }
       ]
