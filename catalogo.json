@@ -1,8 +1,8 @@
 {
   "format": 1,
-  "seq": 20,
-  "generated": "2026-12-29T17:09:58Z",
-  "expires": "2027-06-27T17:09:58Z",
+  "seq": 21,
+  "generated": "2026-12-29T17:19:01Z",
+  "expires": "2027-06-27T17:19:01Z",
   "modules": [
     {
       "id": "argos.archivos",
@@ -171,9 +171,22 @@
       "id": "argos.pruebas",
       "title": "Pruebas",
       "description": "Colecciones HTTP, casos desde Markdown, variables, validaciones y exportación a Postman.",
-      "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBhcmlhLWhpZGRlbj0idHJ1ZSIgZm9jdXNhYmxlPSJmYWxzZSIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik05IDNoNiIvPjxwYXRoIGQ9Ik0xMCAzdjZsLTUuNSA5LjVBMS43IDEuNyAwIDAgMCA2IDIxaDEyYTEuNyAxLjcgMCAwIDAgMS41LTIuNUwxNCA5VjMiLz48cGF0aCBkPSJNNy41IDE1aDkiLz48L3N2Zz4K",
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNOSAzaDYiLz48cGF0aCBkPSJNMTAgM3Y2bC01LjUgOS41QTEuNyAxLjcgMCAwIDAgNiAyMWgxMmExLjcgMS43IDAgMCAwIDEuNS0yLjVMMTQgOVYzIi8+PHBhdGggZD0iTTcuNSAxNWg5Ii8+PC9zdmc+Cg==",
       "repository": "https://github.com/ronal-xavi/argos-modulo-pruebas",
       "versions": [
+        {
+          "version": "1.0.1",
+          "api": "^2.0.0",
+          "core": ">=0.3.0 <1.0.0",
+          "arch": "aarch64-apple-darwin",
+          "url": "https://github.com/ronal-xavi/argos-modulo-pruebas/releases/download/v1.0.1/argos.pruebas-1.0.1-aarch64-apple-darwin.argos",
+          "sha256": "798bd9134e6bb91c44b12f3d7356078930fe0f84b822cdeffe23317b0596645b",
+          "size": 2788595,
+          "permissions": [
+            "network",
+            "process.spawn"
+          ]
+        },
         {
           "version": "1.0.0",
           "api": "^2.0.0",
@@ -196,6 +209,23 @@
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSI2IiBjeT0iNiIgcj0iMiIvPjxjaXJjbGUgY3g9IjYiIGN5PSIxOCIgcj0iMiIvPjxjaXJjbGUgY3g9IjE4IiBjeT0iOCIgcj0iMiIvPjxwYXRoIGQ9Ik02IDh2OE0xOCAxMGMwIDQtNiAzLTEwIDYiLz48L3N2Zz4K",
       "repository": "https://github.com/ronal-xavi/argos-modulo-git",
       "versions": [
+        {
+          "version": "2.0.6",
+          "api": "^2.0.0",
+          "core": ">=0.3.0 <1.0.0",
+          "arch": "aarch64-apple-darwin",
+          "url": "https://github.com/ronal-xavi/argos-modulo-git/releases/download/v2.0.6/argos.repos-2.0.6-aarch64-apple-darwin.argos",
+          "sha256": "c5336b7eb9d5053c05dc07f4f756e8009bd4c8780922f73ce377ba11a51d440f",
+          "size": 5270258,
+          "permissions": [
+            "network",
+            "process.spawn",
+            "secrets",
+            "terminal",
+            "workspace.read",
+            "workspace.write"
+          ]
+        },
         {
           "version": "2.0.5",
           "api": "^2.0.0",
