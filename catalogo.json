@@ -1,9 +1,32 @@
 {
   "format": 1,
-  "seq": 22,
-  "generated": "2026-12-29T17:49:12Z",
-  "expires": "2027-06-27T17:49:12Z",
+  "seq": 23,
+  "generated": "2026-12-30T04:31:21Z",
+  "expires": "2027-06-28T04:31:21Z",
   "modules": [
+    {
+      "id": "argos.agents",
+      "title": "Agents",
+      "description": "Conversaciones con Codex y Claude Code, orquestación y revisión de subtareas por workspace.",
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjQiIHk9IjciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxMyIgcng9IjQiLz48cGF0aCBkPSJNMTIgN1YzSDlNOSAxMnYybTYtMnYyTTIgMTJ2M20yMC0zdjNNMTAgMTdoNCIvPjwvc3ZnPgo=",
+      "repository": "https://github.com/ronal-xavi/argos-modulo-agents",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "api": "^2.1.0",
+          "core": ">=0.3.0 <1.0.0",
+          "arch": "aarch64-apple-darwin",
+          "url": "https://github.com/ronal-xavi/argos-modulo-agents/releases/download/v0.1.0/argos.agents-0.1.0-aarch64-apple-darwin.argos",
+          "sha256": "8203dee2940b77d08de5d4a0cecf99dd3456a7b6979949fb598418f5dd726e9d",
+          "size": 420960,
+          "permissions": [
+            "network",
+            "process.spawn",
+            "workspace.read"
+          ]
+        }
+      ]
+    },
     {
       "id": "argos.archivos",
       "title": "Archivos",
