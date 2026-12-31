@@ -1,8 +1,8 @@
 {
   "format": 1,
-  "seq": 48,
-  "generated": "2026-12-31T20:49:20Z",
-  "expires": "2027-06-29T20:49:20Z",
+  "seq": 49,
+  "generated": "2026-12-31T21:05:33Z",
+  "expires": "2027-06-29T21:05:33Z",
   "modules": [
     {
       "id": "argos.agents",
@@ -11,6 +11,22 @@
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjQiIHk9IjciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxMyIgcng9IjQiLz48cGF0aCBkPSJNMTIgN1YzSDlNOSAxMnYybTYtMnYyTTIgMTJ2M20yMC0zdjNNMTAgMTdoNCIvPjwvc3ZnPgo=",
       "repository": "https://github.com/ronal-xavi/argos-modulo-agents",
       "versions": [
+        {
+          "version": "0.7.10",
+          "api": "^2.1.0",
+          "core": ">=0.3.0 <1.0.0",
+          "arch": "aarch64-apple-darwin",
+          "url": "https://github.com/ronal-xavi/argos-modulo-agents/releases/download/v0.7.10/argos.agents-0.7.10-aarch64-apple-darwin.argos",
+          "sha256": "49c79159530a990fd6c1f5be859665d6057a00ba707e0785b6f14a9fc54c37f7",
+          "size": 1283941,
+          "permissions": [
+            "network",
+            "process.spawn",
+            "terminal",
+            "workspace.read",
+            "workspace.write"
+          ]
+        },
         {
           "version": "0.7.9",
           "api": "^2.1.0",
